@@ -8,7 +8,7 @@
 class Cecilia {
     constructor() {
         🧧pronouns: [she, they];
-        🌱code: [javascript, php, java, html, css];
+        🌱code: [javascript (angular), php (symfony), html, css];
         🌸misc: [photoshop, figma];
         🌼hobbies: {
             writing: "stories about fictional characters";
@@ -19,7 +19,7 @@ class Cecilia {
 
     getStatus() {
         return {
-            workingOn: "a flowershop backoffice with react and spring",
+            workingOn: "a groceries and recipes lists pwa app",
         };
     }
 
