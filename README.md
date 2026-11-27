@@ -7,14 +7,14 @@
 ```javascript
 class Cecilia {
     constructor() {
-        🧧pronouns: [she, they];
+        🧧pronouns: [she, her];
         🌱code: [javascript (angular), php (symfony), html, css];
-        🌸misc: [photoshop, figma];
+        🌸misc: [photoshop, illustrator, figma];
         🌼hobbies: {
             writing: "stories about fictional characters";
             watching: "many series and a few movies";
         };
-        🍰spokenLanguages: [french, english];
+        🍰spokenLanguages: [french, english, korean, vietnamese];
     }
 
     getStatus() {
